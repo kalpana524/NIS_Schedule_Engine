@@ -1,0 +1,24 @@
+
+{
+  "schedule_version": "demo_v1",
+  "effective_date": "2026-12-17",
+  "vaccines": [
+    {
+      "vaccine_name": "Example Vaccine",
+      "doses": [
+        {
+          "dose_number": 1,
+          "recommended_age_days": 42,
+          "minimum_age_days": 42,
+          "minimum_interval_days": 0
+        },
+        {
+          "dose_number": 2,
+          "recommended_age_days": 70,
+          "minimum_age_days": 70,
+          "minimum_interval_days": 28
+        }
+      ]
+    }
+  ]
+}

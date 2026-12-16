@@ -1,0 +1,63 @@
+
+/* Page background and font */
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Main report area */
+#report {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+/* Report heading */
+h1, h2, h3 {
+    color: #111111;
+    font-weight: 600;
+}
+
+/* Summary and environment tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 25px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: left;
+}
+
+th {
+    background: #f2f2f2;
+}
+
+/* Test result rows */
+#results-table tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+#results-table td {
+    padding: 14px;
+}
+
+/* Test result labels */
+.passed {
+    color: #176b38;
+    font-weight: bold;
+}
+
+.failed {
+    color: #b42318;
+    font-weight: bold;
+}
+
+/* General spacing */
+p, li {
+    font-size: 14px;
+}
